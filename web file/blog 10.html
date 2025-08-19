@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Jost', 'Open Sans'
+        }
+
+        .main {
+            display: block;
+            margin: 70px 0;
+        }
+
+        .container {
+            display: block;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0px 15px;
+            box-sizing: border-box;
+        }
+
+        .main .inner-main {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -15px;
+            margin-left: -15px;
+        }
+
+        .main .inner-main .child-left {
+            width: 41%;
+            padding: 0px 15px;
+            box-sizing: border-box;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        .main .inner-main .child-right {
+            width: 59%;
+            padding: 0px 15px;
+            box-sizing: border-box;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+
+        img {
+            display: block;
+            height: auto;
+            width: 100%;
+        }
+
+        .text {
+            position: absolute;
+            top: 60%;
+            left: 0;
+            right: 0;
+            color: #ffffff;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        strong {
+            font-size: 22px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        .space{
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+            <div class="inner-main">
+                <div class="child-left">
+                    <img src="assets/image/21.jpg" alt="">
+                    <div class="text">
+                        <p>
+                            <strong>Sofa & Armchair on sale</strong><br>
+                            20% off on selected items
+                        </p>
+
+                    </div>
+
+                </div>
+                <div class="child-right">
+                    <img src="assets/image/22.jpg" alt="">
+                    <div class="text">
+                        <p>
+                            <strong> Flat sale on office furniture</strong> <br>
+                            Get the best deal today!
+                        </p>
+
+                    </div>
+
+                </div>
+                <div class="child-right space">
+                    <img src="assets/image/23.jpg" alt="">
+                     <div class="text">
+                        <p>
+                            <strong>  Bed room furniture</strong> <br>
+                             30% off on selected items
+                        </p>
+
+                    </div>
+                </div>
+                <div class="child-left space">
+                    <img src="assets/image/24.jpg" alt="">
+                     <div class="text">
+                        <p>
+                            <strong>  Home office solutions</strong> <br>
+                             Up to 50% off today!!
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

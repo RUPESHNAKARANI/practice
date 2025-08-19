@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Jost", sans-serif;
+        }
+
+        .main {
+            display: block;
+        }
+
+        .main .inner-main {
+            display: flex;
+            margin-right: -15px;
+            margin-left: -15px;
+        }
+
+        .main .inner-main .child {
+            padding: 0px 15px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        img {
+            display: block;
+            height: auto;
+            width: 100%;
+        }
+
+
+        .text {
+            position: absolute;
+            top: 30%;
+            left: 55%;
+            right: 0;
+            transform: translate(0, -50%);
+            font-size: 28px;
+            color: #051829;
+            line-height: 1.5;
+        }
+
+        h4 {
+            font-size: 48px;
+            font-weight: 600;
+            color: #f96a6e;
+            margin-bottom: -15px;
+
+        }
+
+        a {
+            display:inline-block;
+            background-color: #f96a6e;
+            color: white;
+            font-size: 16px;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-top: 15px;
+
+
+        }
+
+        strong {
+            font-size: 64px;
+            font-weight: 900;
+        }
+
+        span {
+            display: block;
+            font-size: 40px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="inner-child">
+            <div class="child">
+                <img src="assets/image/10.jpg" alt="">
+                <div class="text">
+                    <h4>Best Collection</h4>
+                    <span>
+                        FLAT <strong>20</strong>% OFF!
+                    </span>
+                    Order Now <br>
+                    <a href="">SHOP TODAY</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

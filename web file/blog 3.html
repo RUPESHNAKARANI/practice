@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Jost", sans-serif;
+        }
+
+        .main {
+            display: block;
+            margin: 35px 0;
+
+        }
+
+        .container {
+            display: block;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0px 15px;
+            box-sizing: border-box;
+        }
+
+        .main .inner-main {
+            display: flex;
+            margin-left: -15px;
+            margin-right: -15px;
+        }
+
+        .main .inner-main .child {
+            width: 50%;
+            padding: 0px 15px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        strong {
+            display: block;
+            font-size: 50px;
+            color: #dce2e7;
+            margin-bottom: 5px;
+        }
+
+        .text span {
+            color: red;
+        }
+
+
+
+        .text {
+            position: absolute;
+            top: 50%;
+            text-transform: capitalize;
+            left: 10%;
+            right: 0;
+            color: #fff;
+            font-size: 30px;
+            font-weight: 500;
+            transform: translate(0, -50%);
+        }
+
+        a {
+            display: inline-block;
+            background: red;
+            padding: 10px 15px;
+            border-radius: 10px;
+            color: #fff;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+            <div class="inner-main">
+                <div class="child">
+                    <img src="assets/image/6.jpg" alt="">
+                    <div class="text">
+                        <p>
+                            <strong>Engine <span> Oils </span></strong>
+                            Save upto <span>50%</span> off
+                        </p>
+                        <a>SHOP NOW</a>
+                    </div>
+
+                </div>
+                <div class="child">
+                    <img src="assets/image/7.jpg" alt="">
+                    <div class="text">
+                        <p>
+                            <strong>Custom & <span> Headlights </span> </strong>
+                            Save upto <span> 35% </span> off
+                        </p>
+                        <a>SHOP NOW</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

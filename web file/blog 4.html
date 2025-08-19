@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Jost", sans-serif;
+        }
+
+        .main {
+            display: block;
+
+        }
+
+        .container {
+            display: block;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0px 15px;
+            box-sizing: border-box;
+        }
+
+        .main .inner-main {
+            display: flex;
+            margin-left: -15px;
+            margin-right: -15px;
+        }
+
+        .main .inner-main .child {
+            width: 50%;
+            position: relative;
+            padding: 0px 15px;
+            box-sizing: border-box;
+
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .text {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            left: -50%;
+            font-weight: 400;
+            transform: translate(0, -50%);
+            font-size: 24px;
+            line-height: 1;
+            color: black;
+            text-align: center;
+
+        }
+
+        strong {
+            font-weight: 600;
+            font-size: 40px;
+            display: inline-block;
+            font-size: 36px;
+            padding: 9px 20px;
+
+        }
+
+        span {
+            display: inline-block;
+            font-size: 18px;
+            background-color: #EEAC00;
+            padding: 0px 3px;
+            margin-bottom: 1px;
+            margin: 0;
+            margin-top: 30px;
+
+
+        }
+
+        h2 {
+            display: inline-block;
+            font-size: 36px;
+            padding: 9px 20px;
+            line-height: 22px;
+            border-color: transparent;
+            border: 2px solid #EEAC00;
+            line-height: 22px;
+            font-weight: 600;
+
+        }
+
+        p span {
+            color: #1e1d23;
+            font-size: 18px;
+            text-align: center;
+            text-transform: uppercase;
+            background: #eeac00;
+            padding: 0 3px;
+            line-height: 22px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+            <div class="inner-main">
+                <div class="child">
+                    <img src="assets/image/8.jpg" alt="">
+                    <div class="text">
+                        <p>
+                            <strong>Flat 50% Off</strong> <br>
+                            On Order above $20 <br>
+                        <p>
+                            <span>USE CODE</span><br>
+                        <h2>PIZZA21</h2>
+                        </p>
+
+                        </p>
+                    </div>
+                </div>
+                <div class="child">
+                    <img src="assets/image/9.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
